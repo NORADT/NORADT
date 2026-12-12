@@ -32,4 +32,4 @@ I research how large language models break, and how to defend them, with a focus
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/norah-altowairqi-7b8b211b4/) · nourahdt9@gmail.com
+[LinkedIn](https://www.linkedin.com/in/norah-altowairqi-7b8b211b4/) · [ORCID](https://orcid.org/0009-0009-7951-6766) · norah.d.altowairqi@gmail.com
